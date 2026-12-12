@@ -16,6 +16,7 @@ def divide(a, b):
         raise ValueError("Cannot divide by zero")
     return a / b
 
+#the power function does exponents
 def power(a, b):
     return a ** b
 
