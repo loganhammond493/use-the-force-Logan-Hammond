@@ -1,3 +1,4 @@
+#This program calculates problems using basic math functions
 import sys
 
 def add(a, b):
