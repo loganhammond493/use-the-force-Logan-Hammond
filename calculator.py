@@ -16,9 +16,12 @@ def divide(a, b):
         raise ValueError("Cannot divide by zero")
     return a / b
 
+def power(a, b):
+    return a ** b
+
 def main():
     if len(sys.argv) != 4:
-        print("Usage: python calculator.py <add|subtract|multiply|divide> <num1> <num2>")
+        print("Usage: python calculator.py <add|subtract|multiply|divide|power> <num1> <num2>")
         sys.exit(1)
 
     operation = sys.argv[1]
@@ -30,6 +33,7 @@ def main():
         "subtract": subtract,
         "multiply": multiply,
         "divide": divide,
+        "power": power,
     }
 
     if operation not in ops:
